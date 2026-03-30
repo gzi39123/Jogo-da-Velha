@@ -1,0 +1,8 @@
+.tabuleiro {
+    width: 384px;
+}
+
+.espaço {
+    height: 48px;
+   border: 1px solid black;
+}
